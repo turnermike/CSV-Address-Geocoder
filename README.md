@@ -1,6 +1,8 @@
-# CSV Geocoding Script
+# CSV Address Geocoder
 
-`geocode.py` fills latitude and longitude columns in a CSV using street addresses.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+A Python script that geocodes a CSV of street addresses into latitude and longitude using OpenStreetMap's Nominatim service. It adds `lat` and `lng` columns to your file, so you can import the results into WP Go Maps, a WordPress map plugin, and show each location as a pin without manual lookups.
 
 ## Requirements
 
@@ -44,7 +46,7 @@ The CSV must have an `address` column. The script creates `lat` and `lng` column
 
 ## Output
 
-The script writes `OUTPUT_CSV` (default: `thunder-bay-geocoded.csv`) to the same folder. It does not modify the input file.
+The script writes `OUTPUT_CSV` to the same folder. It does not modify the input file.
 
 ## Notes
 
@@ -53,3 +55,7 @@ The script writes `OUTPUT_CSV` (default: `thunder-bay-geocoded.csv`) to the same
 - Set a valid contact email in the User-Agent in `geocode.py`. Nominatim may block requests with fake or generic agents.
 - Suite numbers (such as `#302`, `unit 402`, or `Suite 400`) may geocode to the street centroid rather than the exact unit. Spot-check those pins against Google Maps.
 - Failed lookups leave `lat` and `lng` blank and are counted at the end.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
