@@ -1,0 +1,8 @@
+# Data files: input and geocoded output may contain addresses
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
